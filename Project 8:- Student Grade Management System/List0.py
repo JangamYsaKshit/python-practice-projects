@@ -2,7 +2,7 @@
 # 1. Basic Project – Student Grade Management System
 
 # db
-student_marks_DB = 
+student_marks_DB = []
 student_id_number = 0
 
 
